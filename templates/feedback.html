@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %} Feedback {% endblock %}
+{% block content %} 
+<form method="POST" action="/feedback">
+    <label for="Username">User Name</label>
+    <input type="text" , name="username" ,id="username" , placeholder=" Enter Your Username">
+    <label for="messege"> Messege</label>
+    <input type="text" , name="messege" , id="messege" , placeholder="Enter Your Feedback">
+    <input type="submit" , value="submit feedback">
+</form>
+{% endblock %}
